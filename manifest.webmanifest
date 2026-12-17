@@ -1,0 +1,8 @@
+{
+ "name":"Frenchie Run: Cartagena",
+ "short_name":"Frenchie Run",
+ "description":"¡Corre, descubre y disfruta! Una carrera musical con Frenchie Sound.",
+ "lang":"es","start_url":"./","scope":"./","display":"standalone","orientation":"portrait",
+ "background_color":"#141414","theme_color":"#141414",
+ "icons":[{"src":"icon-192.png","type":"image/png","sizes":"192x192"},{"src":"icon-512.png","type":"image/png","sizes":"512x512"}]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#141414"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+<title>Frenchie Run: Cartagena · Frenchie Sound</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="app">
+<div id="world"></div>
+<section id="home" hidden>
+ <header><small>Frenchie Sound presenta</small><h1>FRENCHIE <em>RUN</em></h1><h2>CARTAGENA</h2><p>¡Corre, descubre y disfruta!</p></header>
+ <nav><button class="primary" data-act="start"><svg viewBox="0 0 24 24"><path d="M5 2L22 12L5 22Z"/></svg>Aventura musical</button><div class="duo"><button data-act="infinite">Carrera infinita</button><button data-act="quests">Misiones y logros</button></div>
+ <div class="options">
+ <button data-act="how"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2m0 3v.1"/></svg>Cómo jugar</button>
+ <button data-act="stats"><svg viewBox="0 0 24 24"><path d="M4 20v-8h3v8zm7 0V4h3v16zm7 0V9h3v11z"/></svg>Estadísticas</button>
+ <button data-act="settings"><svg viewBox="0 0 24 24"><path d="M3 6h3m5 0h10M3 12h10m5 0h3M3 18h4m5 0h9"/><circle cx="8.5" cy="6" r="2.3"/><circle cx="15.5" cy="12" r="2.3"/><circle cx="9.5" cy="18" r="2.3"/></svg>Configuración</button>
+ <button data-act="credits"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6m0-10v.15"/></svg>Créditos</button>
+ </div><footer>Desarrollado por RTC Producciones.</footer></nav>
+</section>
+<section id="hud" hidden>
+<progress id="track" max="1"></progress><button hidden id="tram" data-act="tram">Subir al tranvía →</button><div id="forecast"></div><div id="event"></div>
+<div class="top"><div class="pill"><div id="lives"></div><div id="meters"></div><div id="pace"></div></div><div class="score"><b id="score"></b><div id="notes"></div></div><button aria-label="Pausa" data-act="pause"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="5"/></svg></button></div>
+<div id="risk">Guardia <i><b></b></i></div><div id="buff"></div><div id="combo"></div><div id="notice"></div>
+<div id="boost"><svg viewBox="0 0 30 24"><circle cx="6" cy="18" r="3"/><circle cx="24" cy="18" r="3"/><path d="M1 10l4 4h20l4-4"/></svg><span id="charge"></span><div><i id="gauge"></i></div></div>
+</section>
+<button data-act="skip" id="skip" hidden>Omitir ›</button><div id="shout" hidden></div>
+<section id="modal" hidden><article id="panel"></article></section>
+<div id="loader"><b>FRENCHIE <em>RUN</em></b><p>Preparando Cartagena…</p></div>
+<div id="rotate">Gira tu celular para jugar en vertical.</div>
+</main>
+<script src="track.js"></script><script src="game.js"></script>
+</body></html>
